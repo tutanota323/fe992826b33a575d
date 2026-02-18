@@ -1,0 +1,5 @@
+Video URL:
+https://tutanota323.github.io/player/?list=https://raw.githubusercontent.com/tutanota323/fe992826b33a575d/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tutanota323.github.io/player/?list=https://raw.githubusercontent.com/tutanota323/fe992826b33a575d/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
